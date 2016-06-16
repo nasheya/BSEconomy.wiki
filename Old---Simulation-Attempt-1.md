@@ -30,12 +30,19 @@ In trading:
 * Let Ni be the number of connections for player i. For each player, give 1/Ni to each of your connections.
 
 How the simulation works:
+
 1. Add all the possible combination of pairs for each buyer and seller in a list.
+
 2. Now the round begins. See if according to the probability, you'll be adding an agent. If so, adjust the matrix accordingly.
+
 3. Randomly pick a pair from the list. Mark them as having gone at least once.
+
 4. See if they choose to connect or disconnect or maintain based on their status. Add the costs to the running total of costs the player must pay.
-5. Continue 2-3 until every player has gone at least once.
+
+5. Continue 3-4 until every player has gone at least once.
+
 6. At the end of the network formation, trade. Each agent adds the goods they get to their backpack, which is all the goods they've gotten since the beginning of the simulation.
+
 7. That concludes one round.
 
 WHAT I REALIZED I DID WRONG:
