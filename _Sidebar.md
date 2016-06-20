@@ -1,0 +1,8 @@
+* [Home](https://github.com/nasheya/BSEconomy/wiki)
+* [Old Simulation Attempt 1](https://github.com/nasheya/BSEconomy/wiki/Old---Simulation-Attempt-1)
+* [Old Simulation Attempt 2](https://github.com/nasheya/BSEconomy/wiki/Old-Simulation-Attempt-2)
+* [Old Simulation Attempt 3](https://github.com/nasheya/BSEconomy/wiki/Old-Simulation-Attempt-3)
+* [Old Simulation Attempt 4](https://github.com/nasheya/BSEconomy/wiki/Old-Simulation-Attempt-4)
+* [One Round Game](https://github.com/nasheya/BSEconomy/wiki/One-Round-Game)
+* [Multiple Round Game, Fixed Number of Rounds](https://github.com/nasheya/BSEconomy/wiki/Multiple-Round-Game---Fixed-Number-of-Rounds)
+* [Incorporating Costs]()
